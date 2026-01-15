@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrayooPro Landing Page</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-color: #f0f8ff;
+  }
+  h1 { color: #0a74da; }
+  p { font-size: 18px; }
+  .button {
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 20px;
+    color: white;
+    background-color: #25D366;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 20px;
+  }
+  .button:hover {
+    background-color: #128C7E;
+  }
+</style>
+</head>
+<body>
+<h1>Karibu kwa BrayooPro</h1>
+<p>Bonyeza kitufe hapa chini kuwasiliana nasi kwa WhatsApp:</p>
+<a class="button" href="https://wa.me/255653018796" target="_blank">Piga WhatsApp</a>
+</body>
+</html>
